@@ -11,7 +11,9 @@
 
 [Overview](#overview) · [Features](#features) · [How it answers](#how-it-answers) · [Corpus](#corpus) · [Data sources](#data-sources) · [Architecture](#architecture) · [Getting started](#getting-started) · [Deploy](#deploy-on-digitalocean) · [Tests](#tests) · [Endpoints](#endpoints)
 
-A Unifesp assistant for **PGD Teletrabalho**: a technical-administrative **Servidor** asks about currently effective telework rules and receives a cited answer from a dated snapshot of numbered **Normative Acts** — or an explicit **Insufficient Evidence** refusal.
+A technical-administrative servidor at Unifesp asks which telework rule is in force. The answer has to cite the current act and an article that opens in the PDF. When the snapshot cannot support the sentence, the reply is **Insufficient Evidence**. A revoked act cannot show up as if it still applied.
+
+**Ask** retrieves a dated snapshot of five numbered normative acts, drafts the answer, and a deterministic citation gate keeps only a citation whose article was retrieved.
 
 ## Overview
 
