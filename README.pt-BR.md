@@ -11,7 +11,9 @@
 
 [Visão geral](#visão-geral) · [Funcionalidades](#funcionalidades) · [Como responde](#como-responde) · [Corpus](#corpus) · [Fontes dos dados](#fontes-dos-dados) · [Arquitetura](#arquitetura) · [Primeiros passos](#primeiros-passos) · [Deploy](#deploy-na-digitalocean) · [Testes](#testes) · [Endpoints](#endpoints)
 
-Assistente da Unifesp para o **PGD Teletrabalho**: um **Servidor** técnico-administrativo pergunta sobre as regras vigentes de teletrabalho e recebe uma resposta citada a partir de um snapshot datado de **atos normativos** numerados — ou uma recusa explícita de **evidência insuficiente**.
+Um servidor técnico-administrativo da Unifesp pergunta qual regra de teletrabalho está em vigor. A resposta tem de citar o ato vigente e um artigo que abre no PDF. Quando o recorte não sustenta a frase, a saída é **evidência insuficiente**. Ato revogado não pode aparecer como se ainda valesse.
+
+O **Ask** recupera um snapshot datado de cinco atos numerados, redige a resposta, e um gate determinístico de citação só deixa passar citação cujo artigo foi recuperado.
 
 
 ## Visão geral
